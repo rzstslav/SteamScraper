@@ -5,7 +5,7 @@ from typing import TypeVar
 from pydantic import BaseModel
 
 from app.models import History, HistoryList, HistoryMethod
-from app.repositories import histories as history_repository
+from app.history import histories as history_repository
 
 ResponseModel = TypeVar("ResponseModel", bound=BaseModel)
 
