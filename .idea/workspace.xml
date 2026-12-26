@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5e9fe39e-fe8d-4327-a81e-1be076251513" name="Changes" comment="refactor (history)folder">
-      <change beforePath="$PROJECT_DIR$/.idea/steamscraper.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/steamscraper.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/scrapers/browser.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/scrapers/browser.py" afterDir="false" />
-    </list>
+    <list default="true" id="5e9fe39e-fe8d-4327-a81e-1be076251513" name="Changes" comment="didn`t saw this shi" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -37,12 +34,12 @@
     &quot;assignee&quot;: &quot;Rozstyslav&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/Rozstyslav/SteamScraper.git&quot;,
-    &quot;accountId&quot;: &quot;a5beff34-568d-43b2-bcd1-5760a5e7b822&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/rzstslav/SteamScraper.git",
+    "accountId": "5cdcd5c8-092d-4cb5-b01f-56a7fc6aa8db"
   }
-}</component>
+}]]></component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
@@ -145,7 +142,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-eff1e8def5f5-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10315.174" />
+        <option value="bundled-python-sdk-3c73f5f83ce7-5c0e4880bfa8-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.12573.39" />
       </set>
     </attachedChunks>
   </component>
@@ -231,7 +228,15 @@
       <option name="project" value="LOCAL" />
       <updated>1787311466809</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="didn`t saw this shi">
+      <option name="closed" value="true" />
+      <created>1798293637834</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1798293637834</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -254,6 +259,7 @@
     <MESSAGE value="changed structure of proj, and implemented non-headless route" />
     <MESSAGE value="final version" />
     <MESSAGE value="refactor (history)folder" />
-    <option name="LAST_COMMIT_MESSAGE" value="refactor (history)folder" />
+    <MESSAGE value="didn`t saw this shi" />
+    <option name="LAST_COMMIT_MESSAGE" value="didn`t saw this shi" />
   </component>
 </project>
