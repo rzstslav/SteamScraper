@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5e9fe39e-fe8d-4327-a81e-1be076251513" name="Changes" comment="dunno" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DatabaseLocalColorSettings">
+    <colors>
+      <entry key="82d290eb-69f7-44a8-9b79-a550190c067f" value="" />
+    </colors>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="37" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Rozstyslav&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Rozstyslav/SteamScraper.git",
+    "accountId": "5cdcd5c8-092d-4cb5-b01f-56a7fc6aa8db"
+  }
+}]]></component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.258794068265741" />
+      <entry key="MS500" value="3.962376273161196" />
+      <entry key="S2" value="12.342444975141419" />
+      <entry key="S5" value="25.58871291472891" />
+      <entry key="S10" value="41.522087170596656" />
+      <entry key="S30" value="65.99278647080448" />
+      <entry key="S60" value="79.3775273888127" />
+      <entry key="M2" value="97.81090788302174" />
+      <entry key="M5" value="125.59431442839563" />
+      <entry key="M10" value="141.58628509904514" />
+      <entry key="M15" value="148.40404700183154" />
+      <entry key="M30" value="158.4170087354588" />
+      <entry key="H1" value="192.52225978636835" />
+      <entry key="H2" value="362.13290863679725" />
+      <entry key="H4" value="720.251816969772" />
+      <entry key="D1" value="1543.8225299194755" />
+      <entry key="W1" value="1783.8852247419707" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="5.363290998709136E-111" />
+      <entry key="S60" value="7.323449323037009E-56" />
+      <entry key="M2" value="2.706187229856237E-28" />
+      <entry key="M5" value="9.39600276988754E-12" />
+      <entry key="M10" value="3.0652903659256535E-6" />
+      <entry key="M15" value="2.1102067932052328E-4" />
+      <entry key="M30" value="0.014607862723504844" />
+      <entry key="H1" value="0.13441486760212615" />
+      <entry key="H2" value="0.5667118118740431" />
+      <entry key="H4" value="1.5110614041283945" />
+      <entry key="D1" value="4.0411210348165545" />
+      <entry key="W1" value="4.8487833419582556" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.2229546826036213" />
+      <entry key="MS500" value="3.936911791053773" />
+      <entry key="S2" value="12.321590045337349" />
+      <entry key="S5" value="25.57122764810401" />
+      <entry key="S10" value="41.50788428686845" />
+      <entry key="S30" value="65.98525545316653" />
+      <entry key="S60" value="79.37297933734456" />
+      <entry key="M2" value="97.80804845366437" />
+      <entry key="M5" value="125.59277528140078" />
+      <entry key="M10" value="141.58539541596403" />
+      <entry key="M15" value="148.4036264822671" />
+      <entry key="M30" value="158.43125018017093" />
+      <entry key="H1" value="192.65608800688784" />
+      <entry key="H2" value="362.6976369820652" />
+      <entry key="H4" value="721.7597247406318" />
+      <entry key="D1" value="1547.8622086002256" />
+      <entry key="W1" value="1788.7337623472588" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3HzfmHyOGxC66MqrCbScUdzBHrn" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Git.Working.Tree.Tab.closed.by.user": "closed",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "ml.llm.LLMConfigurable",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-3c73f5f83ce7-5c0e4880bfa8-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.12573.39" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5e9fe39e-fe8d-4327-a81e-1be076251513" name="Changes" comment="" />
+      <created>1786875975130</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1786875975130</updated>
+      <workItem from="1788858309560" duration="448000" />
+      <workItem from="1789460466129" duration="163000" />
+    </task>
+    <task id="LOCAL-00001" summary="fastapi layout">
+      <option name="closed" value="true" />
+      <created>1786876126337</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1786876126337</updated>
+    </task>
+    <task id="LOCAL-00002" summary="fastapi layout">
+      <option name="closed" value="true" />
+      <created>1786876382513</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1786876382513</updated>
+    </task>
+    <task id="LOCAL-00003" summary="fastapi layout">
+      <option name="closed" value="true" />
+      <created>1786876390278</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1786876390278</updated>
+    </task>
+    <task id="LOCAL-00004" summary="fastapi layout">
+      <option name="closed" value="true" />
+      <created>1786876500767</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1786876500767</updated>
+    </task>
+    <task id="LOCAL-00005" summary="1st route (http)">
+      <option name="closed" value="true" />
+      <created>1786880491124</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1786880491124</updated>
+    </task>
+    <task id="LOCAL-00006" summary="changed structure of proj, and implemented non-headless route">
+      <option name="closed" value="true" />
+      <created>1786888103676</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1786888103676</updated>
+    </task>
+    <task id="LOCAL-00007" summary="final version">
+      <option name="closed" value="true" />
+      <created>1786975697874</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1786975697874</updated>
+    </task>
+    <task id="LOCAL-00008" summary="final version">
+      <option name="closed" value="true" />
+      <created>1786975764483</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1786975764483</updated>
+    </task>
+    <task id="LOCAL-00009" summary="refactor (history)folder">
+      <option name="closed" value="true" />
+      <created>1787311466809</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1787311466809</updated>
+    </task>
+    <task id="LOCAL-00010" summary="dunno">
+      <option name="closed" value="true" />
+      <created>1798291696561</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1798291696561</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="fastapi layout" />
+    <MESSAGE value="1st route (http)" />
+    <MESSAGE value="changed structure of proj, and implemented non-headless route" />
+    <MESSAGE value="final version" />
+    <MESSAGE value="refactor (history)folder" />
+    <MESSAGE value="dunno" />
+    <option name="LAST_COMMIT_MESSAGE" value="dunno" />
+  </component>
+</project>
