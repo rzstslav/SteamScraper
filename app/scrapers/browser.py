@@ -14,7 +14,7 @@ from app.config import settings
 from app.exceptions import BrowserOpenError
 from app.models import GameDetailsResponse, GameReview
 
-
+###ASYYYYYNC                   playwrite
 class VisibleSteamBrowser:
     def __init__(self) -> None:
         self._driver: webdriver.Chrome | None = None
